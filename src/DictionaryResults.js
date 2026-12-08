@@ -1,0 +1,58 @@
+import React from "react";
+import "./DictionaryResults.css";
+
+function DictionaryResults({ wordData }) {
+  const phonetic = wordData.phonetics.find((item) => item.text);
+
+  const audio = wordData.phonetics.find((item) => item.audio);
+
+  return (
+    <div className="dictionary-results">
+      {/* Word heading */}
+      <div className="word-header">
+        <h2 className="word">{wordData.word}</h2>
+
+        <p className="phonetic">{wordData.phonetic || phonetic?.text}</p>
+
+        {audio && <audio controls src={audio.audio} />}
+      </div>
+
+      {/* Meanings */}
+      <div className="word-meanings">
+        {wordData.meanings.map((meaning, index) => (
+          <div className="meaning-section" key={index}>
+            <h3 className="part-of-speech">{meaning.partOfSpeech}</h3>
+
+            {/* Definitions */}
+            <div className="definitions">
+              {meaning.definitions.slice(0, 3).map((item, definitionIndex) => (
+                <p className="definition" key={definitionIndex}>
+                  {definitionIndex + 1}. {item.definition}
+                </p>
+              ))}
+            </div>
+
+            {/* Synonyms and antonyms */}
+            <div className="word-relations">
+              {meaning.synonyms.length > 0 && (
+                <p className="synonyms">
+                  <span className="section-label">Synonyms:</span>{" "}
+                  {meaning.synonyms.join(", ")}
+                </p>
+              )}
+
+              {meaning.antonyms.length > 0 && (
+                <p className="antonyms">
+                  <span className="section-label">Antonyms:</span>{" "}
+                  {meaning.antonyms.join(", ")}
+                </p>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default DictionaryResults;
