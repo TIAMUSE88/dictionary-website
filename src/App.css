@@ -1,22 +1,33 @@
+@font-face {
+  font-family: "MS Dictionary";
+  src: url("./fonts/ms-sans-serif-1.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
   background-color: #fbf6f6;
   color: black;
 }
 .App {
-  text-align: center;
   color: black;
-  margin-top: 65px;
   margin-bottom: 50px;
+}
+
+.App-title {
+  font-family: "MS Dictionary", sans-serif;
 }
 .Dictionary-App {
   display: flex;
+  text-align: center;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   margin: 0 auto;
   border: 1px solid #ccc;
   color: black;
-  width: 950px;
+  width: 750px;
   background-color: #d6d6d6;
 }
 .WindowFrame-Header {
@@ -51,7 +62,8 @@ h2 {
   margin-right: 30px;
   cursor: pointer;
   color: black;
+  font-family: "MS Dictionary", sans-serif;
 }
 .Window-Content {
-  padding: 200px;
+  padding: 100px;
 }
