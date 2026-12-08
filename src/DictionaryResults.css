@@ -1,0 +1,49 @@
+.word {
+  font-size: 3.5em;
+  font-weight: bold;
+  padding: 5px;
+}
+.phonetic {
+  font-size: 1.5em;
+  font-style: italic;
+  font-family: "MS Dictionary", sans-serif;
+  color: #777777;
+}
+
+.word-definition {
+  font-size: 1.5em;
+  margin-top: 20px;
+  color: black;
+}
+
+.meaning-section {
+  padding: 25px;
+  border-bottom: 2.5px solid #ddd;
+}
+.part-of-speech {
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 1.5em;
+  color: #9d138a;
+}
+.definitions {
+  margin-top: 15px;
+  font-family: "MS Dictionary", sans-serif;
+  margin-bottom: 4em;
+}
+.section-label {
+  font-weight: bold;
+  font-style: italic;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #9d138a;
+}
+
+.synonyms,
+.antonyms {
+  margin-top: 10px;
+  font-family: "MS Dictionary", sans-serif;
+}
+.word-relations {
+  margin-top: 20px;
+}
