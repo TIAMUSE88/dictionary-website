@@ -2,9 +2,56 @@ body {
   background-color: #fbf6f6;
   color: black;
 }
-
-.brand-logo {
-  max-width: 500px;
-  display: block;
+.App {
+  text-align: center;
+  color: black;
+  margin-top: 65px;
+  margin-bottom: 50px;
+}
+.Dictionary-App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   margin: 0 auto;
+  border: 1px solid #ccc;
+  color: black;
+  width: 950px;
+  background-color: #d6d6d6;
+}
+.WindowFrame-Header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  width: 100%;
+  color: rgb(24, 26, 25);
+  background: linear-gradient(to right, #870485, #d43996);
+  height: 30px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0;
+  color: #f2f2f2;
+}
+
+.Window-Menu {
+  display: flex;
+  align-self: stretch;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  padding: 10px;
+  color: black;
+  margin-left: 15px;
+}
+
+.Window-Menu-Item {
+  margin-top: 20px;
+  margin-right: 30px;
+  cursor: pointer;
+  color: black;
+}
+.Window-Content {
+  padding: 200px;
 }

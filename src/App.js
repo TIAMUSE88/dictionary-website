@@ -1,17 +1,24 @@
 import "./PinkGridLogo.png";
 import "./App.css";
+import Dictionary from "./Dictionary";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <p>Hello, World!</p>
-        <img
-          src={require("./PinkGridLogo.png")}
-          className="img-fluid brand-logo"
-          alt="logo"
-        />
-      </header>
+      <div className="Dictionary-App">
+        <header className="WindowFrame-Header">
+          <h2 className="App-title">Dictionary</h2>
+        </header>
+        <div className="Window-Menu">
+          <p className="Window-Menu-Item">File</p>
+          <p className="Window-Menu-Item">Edit</p>
+          <p className="Window-Menu-Item">View</p>
+          <p className="Window-Menu-Item">Help</p>
+        </div>
+        <div className="Window-Content">
+          <Dictionary />
+        </div>
+      </div>
     </div>
   );
 }
