@@ -10,7 +10,6 @@ function App() {
           <h2 className="App-title">Dictionary</h2>
         </header>
         <div className="Window-Menu">
-          <p className="Window-Menu-Item">File</p>
           <p className="Window-Menu-Item">Edit</p>
           <p className="Window-Menu-Item">View</p>
           <p className="Window-Menu-Item">Help</p>
