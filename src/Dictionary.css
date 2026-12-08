@@ -1,18 +1,19 @@
-dictionary-container {
+.dictionary-container {
   align-items: center;
   justify-content: center;
   margin-top: 20px;
   color: black;
+  font-family: "MS Dictionary", sans-serif;
 }
 .search-prompt {
-  font-size: 15px;
+  font-size: 17px;
   margin: 50px;
   color: black;
 }
 .search-input {
   background-color: #f2f2f2;
   padding: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 25px;
   color: black;
   width: 275px;
   height: 42px;
@@ -23,9 +24,9 @@ dictionary-container {
 .search-button {
   background-color: #f2f2f2;
   color: black;
-  padding: 10px 15px;
-  width: 93px;
-  height: 42px;
+  padding: 10px 15px 30px 15px;
+  width: 120px;
+  height: 45px;
   cursor: pointer;
   font-size: 15px;
   display: block;
