@@ -1,7 +1,14 @@
+import "./Footer.css";
+
 function Footer() {
   return (
     <footer className="footer text-center">
-      <p>© 2027 • PinkGridStudios. All rights reserved.</p>
+      <p>
+        <span className="highlight">
+          ©<span className="branding">2027 • PinkGridStudios.</span>
+        </span>{" "}
+        All rights reserved.
+      </p>
       <p>
         This responsive website was curated by{" "}
         <a
