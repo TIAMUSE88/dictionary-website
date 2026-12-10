@@ -35,4 +35,47 @@
   display: block;
   align-items: center;
   margin: 0 auto;
+  box-shadow:
+    inset -1px -1px 0 #000,
+    inset 1px 1px 0 #fff,
+    inset -2px -2px 0 #808080,
+    inset 2px 2px 0 #d6d6d6;
+}
+.help-section {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 25px;
+  text-align: left;
+  color: #000;
+}
+
+.help-section h2 {
+  color: #000;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.help-section h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  border-bottom: 1px solid #808080;
+  padding-bottom: 8px;
+}
+
+.help-section h4 {
+  font-size: 15px;
+  margin-top: 18px;
+  margin-bottom: 5px;
+}
+
+.help-section p,
+.help-section li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.help-section ol,
+.help-section ul {
+  padding-left: 25px;
 }
