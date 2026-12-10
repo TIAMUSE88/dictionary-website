@@ -27,8 +27,19 @@ body {
   margin: 0 auto;
   border: 1px solid #ccc;
   color: black;
-  width: 750px;
+  width: min(550px, 94%);
   background-color: #d6d6d6;
+  transition: width 0.4s ease;
+
+  box-shadow:
+    inset -1px -1px 0 #000,
+    inset 1px 1px 0 #fff,
+    inset -2px -2px 0 #808080,
+    inset 2px 2px 0 #dfdfdf;
+}
+
+.Dictionary-App:has(.dictionary-results) {
+  width: min(950px, 94%);
 }
 .WindowFrame-Header {
   display: flex;
@@ -66,4 +77,110 @@ h2 {
 }
 .Window-Content {
   padding: 100px;
+}
+
+/* GLOBAL RESPONSIVE SETTINGS */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.App {
+  width: 100%;
+  padding: 20px 0;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 768px) {
+  .Dictionary-App {
+    width: 94%;
+  }
+
+  .Dictionary-App:has(.dictionary-results) {
+    width: 94%;
+  }
+
+  .WindowFrame-Header {
+    width: 100%;
+    padding: 12px 16px;
+  }
+
+  .Window-Menu {
+    width: 100%;
+    padding: 8px 15px;
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  .Window-Menu-Item {
+    margin: 8px 0;
+  }
+
+  .Window-Content {
+    width: 100%;
+    padding: 45px 25px;
+  }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 480px) {
+  .App {
+    padding: 10px 0;
+  }
+
+  .Dictionary-App,
+  .Dictionary-App:has(.dictionary-results) {
+    width: 96%;
+  }
+
+  .WindowFrame-Header {
+    min-height: 45px;
+    height: auto;
+    padding: 10px 12px;
+  }
+
+  .App-title {
+    font-size: 18px;
+  }
+
+  .Window-Menu {
+    gap: 18px;
+    padding: 5px 12px;
+  }
+
+  .Window-Menu-Item {
+    font-size: 13px;
+  }
+
+  .Window-Content {
+    padding: 30px 12px;
+  }
+
+  .dictionary-container {
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .search-prompt {
+    margin: 25px 0;
+    font-size: 15px;
+  }
+
+  .search-input {
+    width: 100%;
+    max-width: 275px;
+  }
+
+  .search-button {
+    width: 110px;
+  }
 }
