@@ -1,4 +1,3 @@
-import "./PinkGridLogo.png";
 import "./App.css";
 import Dictionary from "./Dictionary";
 
