@@ -1,2 +1,29 @@
-Footer {
+.footer p {
+  font-family: "Inter";
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.branding {
+  text-transform: uppercase;
+  font-family: "Bitcount Grid Single", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.5px;
+  color: #181817;
+}
+
+.highlight {
+  background-color: #fdafefc7;
+}
+a {
+  color: #a2178b;
+  font-weight: bolder;
+  font-style: italic;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  font-size: 15px;
 }
