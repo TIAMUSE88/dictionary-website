@@ -1,3 +1,6 @@
+.Dictionary-App.results-view {
+  width: min(950px, 94%);
+}
 .dictionary-container {
   align-items: center;
   justify-content: center;
