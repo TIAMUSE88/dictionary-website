@@ -2,9 +2,12 @@ import React from "react";
 import "./DictionaryResults.css";
 
 function DictionaryResults({ wordData }) {
-  const phonetic = wordData.phonetics.find((item) => item.text);
+  if (!wordData) {
+    return null;
+  }
 
-  const audio = wordData.phonetics.find((item) => item.audio);
+  const phonetic = wordData.phonetics?.find((item) => item.text);
+  const audio = wordData.phonetics?.find((item) => item.audio);
 
   return (
     <div className="dictionary-results">
@@ -19,13 +22,13 @@ function DictionaryResults({ wordData }) {
 
       {/* Meanings */}
       <div className="word-meanings">
-        {wordData.meanings.map((meaning, index) => (
+        {wordData.meanings?.map((meaning, index) => (
           <div className="meaning-section" key={index}>
             <h3 className="part-of-speech">{meaning.partOfSpeech}</h3>
 
             {/* Definitions */}
             <div className="definitions">
-              {meaning.definitions.slice(0, 3).map((item, definitionIndex) => (
+              {meaning.definitions?.slice(0, 3).map((item, definitionIndex) => (
                 <p className="definition" key={definitionIndex}>
                   {definitionIndex + 1}. {item.definition}
                 </p>
@@ -34,14 +37,14 @@ function DictionaryResults({ wordData }) {
 
             {/* Synonyms and antonyms */}
             <div className="word-relations">
-              {meaning.synonyms.length > 0 && (
+              {meaning.synonyms?.length > 0 && (
                 <p className="synonyms">
                   <span className="section-label">Synonyms:</span>{" "}
                   {meaning.synonyms.join(", ")}
                 </p>
               )}
 
-              {meaning.antonyms.length > 0 && (
+              {meaning.antonyms?.length > 0 && (
                 <p className="antonyms">
                   <span className="section-label">Antonyms:</span>{" "}
                   {meaning.antonyms.join(", ")}
