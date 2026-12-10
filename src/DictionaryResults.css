@@ -8,6 +8,11 @@
   padding: 5px;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
+h3,
+h2 {
+  font-weight: bold;
+}
 .phonetic {
   font-size: 1.5em;
   font-style: italic;
@@ -51,6 +56,15 @@
 }
 .word-relations {
   margin-top: 20px;
+}
+
+.help-section {
+  text-align: center;
+}
+
+.speech {
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 /* Audio player responsive styling */
 
