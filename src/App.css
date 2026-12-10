@@ -76,6 +76,7 @@ h2 {
   display: flex;
   align-self: stretch;
   justify-content: flex-start;
+  align-items: center;
   box-sizing: border-box;
   padding: 10px;
   color: black;
@@ -83,12 +84,20 @@ h2 {
 }
 
 .Window-Menu-Item {
-  margin-top: 20px;
-  margin-right: 30px;
   cursor: pointer;
   color: black;
   font-family: "MS Dictionary", sans-serif;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 20px;
 }
+
+.Window-Menu-Item:hover {
+  text-decoration: underline;
+}
+
 .Window-Content {
   padding: 100px;
 }
