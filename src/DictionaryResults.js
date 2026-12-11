@@ -7,7 +7,16 @@ function DictionaryResults({ wordData }) {
   }
 
   const phonetic = wordData.phonetics?.find((item) => item.text);
-  const audio = wordData.phonetics?.find((item) => item.audio);
+
+  const audio = wordData.phonetics?.find(
+    (item) => item.audio && item.audio.trim() !== "",
+  );
+
+  const audioUrl = audio?.audio
+    ? audio.audio.startsWith("//")
+      ? `https:${audio.audio}`
+      : audio.audio
+    : null;
 
   return (
     <div className="dictionary-results">
@@ -17,7 +26,12 @@ function DictionaryResults({ wordData }) {
 
         <p className="phonetic">{wordData.phonetic || phonetic?.text}</p>
 
-        {audio && <audio controls src={audio.audio} />}
+        {audioUrl && (
+          <audio controls preload="none">
+            <source src={audioUrl} type="audio/mpeg" />
+            Your browser does not support audio playback.
+          </audio>
+        )}
       </div>
 
       {/* Meanings */}
