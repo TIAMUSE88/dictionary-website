@@ -201,6 +201,7 @@ body {
   .search-input {
     width: 100%;
     max-width: 275px;
+    margin: 0 auto;
   }
 
   .search-button {
