@@ -68,7 +68,7 @@ h2 {
 }
 /* Audio player responsive styling */
 
-audio {
+audioUrl {
   display: block;
   width: 100%;
   max-width: 300px;
